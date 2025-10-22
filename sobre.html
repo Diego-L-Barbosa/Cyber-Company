@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - Cyber Company</title>
+    <meta name="description" content="Conheça a Cyber Company - Especialistas em suporte técnico e reparo de dispositivos eletrônicos.">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="min-h-screen bg-background">
+        <header class="header" role="banner">
+            <div class="container header-content">
+                <div class="header-left">
+                    <div class="logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <div class="header-text">
+                        <h1>Cyber Company</h1>
+                        <p>A tecnologia nas mãos dos alunos</p>
+                    </div>
+                </div>
+                <div class="header-right">
+                    <a href="index.html" class="btn btn-outline btn-sm">Voltar ao Sistema</a>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content container" role="main">
+            <div class="about-content">
+                <h1>Sobre a Cyber Company</h1>
+                
+                <div class="about-section">
+                    <h2>Nossa Missão</h2>
+                    <p>
+                        A Cyber Company é uma empresa especializada em suporte técnico e reparo de dispositivos eletrônicos, 
+                        com foco em colocar a tecnologia nas mãos dos alunos de forma acessível e eficiente.
+                    </p>
+                </div>
+
+                <div class="about-section">
+                    <h2>Nossos Serviços</h2>
+                    <div class="services-list">
+                        <div class="service-item">
+                            <h3>Reparo de Computadores</h3>
+                            <p>Diagnóstico e reparo de problemas de hardware e software em desktops e workstations.</p>
+                        </div>
+                        <div class="service-item">
+                            <h3>Reparo de Notebooks</h3>
+                            <p>Manutenção especializada em laptops, incluindo substituição de telas, teclados e componentes internos.</p>
+                        </div>
+                        <div class="service-item">
+                            <h3>Reparo de Tablets</h3>
+                            <p>Serviços de reparo para tablets e dispositivos móveis, com foco em soluções rápidas e eficazes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-section">
+                    <h2>Por que Escolher a Cyber Company?</h2>
+                    <ul class="benefits-list">
+                        <li>✓ Técnicos especializados e certificados</li>
+                        <li>✓ Diagnóstico gratuito e orçamento sem compromisso</li>
+                        <li>✓ Peças originais e garantia nos serviços</li>
+                        <li>✓ Atendimento rápido e eficiente</li>
+                        <li>✓ Sistema online para acompanhar o status do reparo</li>
+                        <li>✓ Preços justos e transparentes</li>
+                    </ul>
+                </div>
+
+                <div class="about-section">
+                    <h2>Contato</h2>
+                    <div class="contact-info">
+                        <p><strong>Email:</strong> contato@cybercompany.com</p>
+                        <p><strong>Telefone:</strong> (11) 1234-5678</p>
+                        <p><strong>WhatsApp:</strong> (11) 91234-5678</p>
+                        <p><strong>Endereço:</strong> Rua da Tecnologia, 123 - São Paulo, SP</p>
+                        <p><strong>Horário de Funcionamento:</strong> Segunda a Sexta, 8h às 18h</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <style>
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        .about-content h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: var(--foreground);
+        }
+
+        .about-section {
+            margin-bottom: 3rem;
+        }
+
+        .about-section h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--foreground);
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 0.5rem;
+        }
+
+        .about-section p {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--muted-foreground);
+            margin-bottom: 1rem;
+        }
+
+        .services-list {
+            display: grid;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .service-item {
+            padding: 1.5rem;
+            background: var(--card);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+        }
+
+        .service-item h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+
+        .benefits-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .benefits-list li {
+            padding: 0.5rem 0;
+            font-size: 1rem;
+            color: var(--foreground);
+        }
+
+        .contact-info {
+            background: var(--card);
+            padding: 1.5rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+        }
+
+        .contact-info p {
+            margin-bottom: 0.5rem;
+            color: var(--foreground);
+        }
+
+        @media (max-width: 768px) {
+            .about-content h1 {
+                font-size: 2rem;
+            }
+            
+            .about-content {
+                padding: 1rem 0;
+            }
+        }
+    </style>
+</body>
+</html>

@@ -1,0 +1,41 @@
+RewriteEngine On
+
+# CORS headers
+Header always set Access-Control-Allow-Origin "*"
+Header always set Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS"
+Header always set Access-Control-Allow-Headers "Content-Type, Authorization, X-Requested-With"
+
+# Redireciona todas as requisições para api/index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^api/(.*)$ api/index.php [QSA,L]
+
+# Bloqueia acesso direto aos arquivos PHP (exceto api, setup e test)
+RewriteCond %{REQUEST_URI} !^/api/
+RewriteCond %{REQUEST_URI} !^/server/setup\.php$
+RewriteCond %{REQUEST_URI} !/setup\.php$
+RewriteCond %{REQUEST_URI} !^/server/test\.php$
+RewriteCond %{REQUEST_URI} !/test\.php$
+RewriteCond %{REQUEST_FILENAME} \.php$
+RewriteRule . - [F,L]
+
+# Configurações de segurança - permite arquivos específicos
+<Files "setup.php">
+    Require all granted
+</Files>
+
+<Files "test.php">
+    Require all granted
+</Files>
+
+# Permite acesso apenas ao index.php da API
+<Files "index.php">
+    Require all granted
+</Files>
+
+# Bloqueia todos os outros arquivos PHP por padrão
+<Files "*.php">
+    <RequireAll>
+        Require all denied
+    </RequireAll>
+</Files>
